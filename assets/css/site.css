@@ -388,6 +388,17 @@ td:last-child, th:last-child { padding-right: 0; }
   padding: 2px 6px;
   border-radius: 3px;
 }
+.post .body ul { margin: 0 0 1em; padding-left: 1.25em; }
+.post .body li { margin: 0.35em 0; }
+.post .body li::marker { color: var(--quiet); }
+.post .attachment {
+  margin-top: 32px;
+  padding: 18px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--display);
+  font-size: 1.0625rem;
+}
 .back { display: inline-block; margin-top: 56px; font-family: var(--display); font-size: 1rem; }
 
 footer {
