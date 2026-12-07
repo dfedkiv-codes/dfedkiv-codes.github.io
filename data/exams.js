@@ -61,7 +61,7 @@ window.EXAMS = [
   { season: "2026–27", invitational: "GullSO Invitational", event: "Chemistry Lab",    division: "C", folder: ""},
   { season: "2026–27", invitational: "GullSO Invitational", event: "Fermi Questions",    division: "C", folder: ""},
   { season: "2026–27", invitational: "Lakeland Highschool Invitational", event: "Chemistry Lab",    division: "C", folder: ""},
-  { season: "2026–27", invitational: "Boyceville Satellite Invitational", event: "Chemistry Lab",    division: "C", folder: "https://drive.google.com/file/d/1AxBMNI_z999VAqbg3DpD3PxkX91Bhz8J/view?usp=sharing"},
+  { season: "2026–27", invitational: "Boyceville Satellite Invitational", event: "Chemistry Lab",    division: "C", folder: "https://drive.google.com/drive/folders/14hq38dX1eMIAZbNUfveW9SRuhjJJFoRE?usp=sharing"},
   { season: "2026–27", invitational: "BullsSO Satellite Invitational", event: "Chemistry Lab",    division: "C", exam: "https://docs.google.com/document/d/1jQbCH4Bcii_8QHiYa2KD7FVWQTYTIuvzcKl3d9qv_Yg/edit?usp=sharing"},
   { season: "2026–27", invitational: "Rickards Satellite Invitational", event: "Chemistry Lab",        division: "C", folder: "https://drive.google.com/drive/folders/1tHEo29RyQ-NpVmi-HmPKm2UVSbFGuADu?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto"},
   { season: "2026–27", invitational: "Rickards Satellite Invitational", event: "Forensics", division: "C", exam: "", folder: "https://drive.google.com/drive/folders/1QrQunYXxt3Y-jnlKerPsPHAf6qH818pV?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto"},
